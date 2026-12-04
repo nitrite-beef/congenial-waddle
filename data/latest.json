@@ -1,144 +1,144 @@
 {
-  "recorded_at_pht": "2026-12-03 06:24",
+  "recorded_at_pht": "2026-12-04 21:29",
   "source": "Open-Meteo",
   "locations": {
     "Naga City": {
       "current": {
-        "time": "2026-12-03T06:15",
+        "time": "2026-12-04T21:15",
         "interval": 900,
-        "temperature_2m": 24.8,
-        "relative_humidity_2m": 93,
+        "temperature_2m": 26.2,
+        "relative_humidity_2m": 87,
         "precipitation": 0.0,
-        "wind_speed_10m": 4.9,
-        "wind_direction_10m": 332,
-        "pressure_msl": 1014.5,
-        "cloud_cover": 100,
-        "weather_code": 3
+        "wind_speed_10m": 2.8,
+        "wind_direction_10m": 18,
+        "pressure_msl": 1013.8,
+        "cloud_cover": 76,
+        "weather_code": 2
       },
       "daily_forecast": {
         "time": [
-          "2026-12-03",
           "2026-12-04",
           "2026-12-05",
           "2026-12-06",
           "2026-12-07",
           "2026-12-08",
-          "2026-12-09"
+          "2026-12-09",
+          "2026-12-10"
         ],
         "temperature_2m_max": [
-          31.5,
-          31.5,
-          31.0,
-          31.4,
+          32.3,
           31.6,
+          31.7,
           32.0,
-          32.1
+          32.3,
+          32.0,
+          32.4
         ],
         "temperature_2m_min": [
+          25.6,
           24.6,
-          25.0,
-          24.8,
-          24.1,
-          24.4,
-          24.0,
-          21.9
+          23.9,
+          24.7,
+          24.3,
+          23.7,
+          25.3
         ],
         "precipitation_sum": [
-          0.7,
+          0.6,
+          1.8,
           0.4,
-          0.3,
-          2.3,
+          0.6,
           1.8,
-          1.8,
-          1.2
+          0.0,
+          3.0
         ],
         "precipitation_probability_max": [
-          71,
           35,
-          47,
-          35,
-          29,
-          65,
-          8
+          27,
+          27,
+          11,
+          73,
+          8,
+          59
         ],
         "wind_speed_10m_max": [
-          14.6,
-          12.4,
-          11.6,
-          8.8,
-          10.2,
-          7.3,
-          9.4
+          11.8,
+          11.3,
+          7.8,
+          11.0,
+          10.4,
+          15.6,
+          13.1
         ]
       }
     },
     "Milaor": {
       "current": {
-        "time": "2026-12-03T06:15",
+        "time": "2026-12-04T21:15",
         "interval": 900,
-        "temperature_2m": 24.8,
-        "relative_humidity_2m": 93,
+        "temperature_2m": 26.2,
+        "relative_humidity_2m": 87,
         "precipitation": 0.0,
-        "wind_speed_10m": 4.9,
-        "wind_direction_10m": 332,
-        "pressure_msl": 1014.5,
-        "cloud_cover": 100,
-        "weather_code": 3
+        "wind_speed_10m": 2.8,
+        "wind_direction_10m": 18,
+        "pressure_msl": 1013.8,
+        "cloud_cover": 76,
+        "weather_code": 2
       },
       "daily_forecast": {
         "time": [
-          "2026-12-03",
           "2026-12-04",
           "2026-12-05",
           "2026-12-06",
           "2026-12-07",
           "2026-12-08",
-          "2026-12-09"
+          "2026-12-09",
+          "2026-12-10"
         ],
         "temperature_2m_max": [
-          31.5,
-          31.5,
-          31.0,
-          31.4,
+          32.3,
           31.6,
+          31.7,
           32.0,
-          32.1
+          32.3,
+          32.0,
+          32.4
         ],
         "temperature_2m_min": [
+          25.6,
           24.6,
-          25.0,
-          24.8,
-          24.1,
-          24.4,
-          24.0,
-          21.9
+          23.9,
+          24.7,
+          24.3,
+          23.7,
+          25.3
         ],
         "precipitation_sum": [
-          0.7,
+          0.6,
+          1.8,
           0.4,
-          0.3,
-          2.3,
+          0.6,
           1.8,
-          1.8,
-          1.2
+          0.0,
+          3.0
         ],
         "precipitation_probability_max": [
-          71,
           35,
-          47,
-          35,
-          29,
-          65,
-          8
+          27,
+          27,
+          11,
+          73,
+          8,
+          59
         ],
         "wind_speed_10m_max": [
-          14.6,
-          12.4,
-          11.6,
-          8.8,
-          10.2,
-          7.3,
-          9.4
+          11.8,
+          11.3,
+          7.8,
+          11.0,
+          10.4,
+          15.6,
+          13.1
         ]
       }
     }
